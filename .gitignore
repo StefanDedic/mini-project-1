@@ -1,7 +1,4 @@
 __pycache__/
 credentials.txt
-docs/
-ops/
 server.log
-tests/
 .venv/
